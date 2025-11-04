@@ -1,0 +1,24 @@
+MOVIE TICKET REPORT
+****************************************
+MOVIE NAME: Oppenheimer
+MOVIE TICKET PRICE: R 22.0
+NUMBER OF TICKETS: 3
+TOTAL TICKET PRICE: R 141.24
+****************************************
+
+MOVIE TICKET REPORT
+****************************************
+MOVIE NAME: Napoleon
+MOVIE TICKET PRICE: R 67.0
+NUMBER OF TICKETS: 7
+TOTAL TICKET PRICE: R 1003.66
+****************************************
+
+MOVIE TICKET REPORT
+****************************************
+MOVIE NAME: Napoleon
+MOVIE TICKET PRICE: R 22.0
+NUMBER OF TICKETS: 4
+TOTAL TICKET PRICE: R 188.32
+****************************************
+
